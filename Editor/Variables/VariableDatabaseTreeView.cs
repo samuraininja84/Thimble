@@ -145,7 +145,7 @@ namespace Thimble.Editor
 
             public CollectionTreeViewItem(string entry, int id) : base(id, 0) => Entry = entry;
 
-            public static CollectionTreeViewItem Create(string entry, int id, string displayName) => new CollectionTreeViewItem(entry, id) { displayName = displayName };
+            public static CollectionTreeViewItem Create(string entry, int id, string displayName) => new(entry, id) { displayName = displayName };
         }
     }
 }
