@@ -74,7 +74,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -102,7 +102,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -130,7 +130,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -158,7 +158,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -186,7 +186,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -214,7 +214,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -242,7 +242,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -270,7 +270,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -298,7 +298,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -326,7 +326,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 
@@ -354,7 +354,7 @@ namespace Thimble
 
         public override void AddCommand(DialogueRunner dialogueRunner)
         {
-            dialogueRunner.AddCommandHandler(commandName, commandMethod);
+            dialogueRunner.AddCommandHandler(commandName, commandMethod.Method);
             commandState = CommandState.Active;
         }
 

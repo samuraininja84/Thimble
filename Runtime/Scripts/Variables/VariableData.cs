@@ -428,11 +428,11 @@ namespace Thimble
 
         #region Get Variable Methods
 
-        public void GetStringVariables() => stringVariables = storage.GetAllVariables().Item2.ConvertTo();
+        public void GetStringVariables() => stringVariables = storage.GetAllVariables().StringVariables.ConvertTo();
 
-        public void GetFloatVariables() => floatVariables = storage.GetAllVariables().Item1.ConvertTo();
+        public void GetFloatVariables() => floatVariables = storage.GetAllVariables().FloatVariables.ConvertTo();
 
-        public void GetBoolVariables() => boolVariables = storage.GetAllVariables().Item3.ConvertTo();
+        public void GetBoolVariables() => boolVariables = storage.GetAllVariables().BoolVariables.ConvertTo();
 
         public string GetVariable(string name, out string value)
         {
